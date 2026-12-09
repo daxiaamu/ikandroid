@@ -1,75 +1,80 @@
 {
-  "totalDownloads": 13722,
+  "totalDownloads": 14001,
   "releases": [
+    {
+      "tag": "v1.11.7",
+      "name": "爱看 1.11.7",
+      "downloads": 259
+    },
     {
       "tag": "v1.11.6",
       "name": "爱看 1.11.6",
-      "downloads": 5713
+      "downloads": 5720
     },
     {
       "tag": "v1.11.5",
       "name": "爱看 1.11.5",
-      "downloads": 3644
+      "downloads": 3645
     },
     {
       "tag": "v1.11.4",
       "name": "爱看 1.11.4",
-      "downloads": 140
+      "downloads": 141
     },
     {
       "tag": "v1.11.3",
       "name": "爱看 1.11.3",
-      "downloads": 489
+      "downloads": 490
     },
     {
       "tag": "v1.11.2",
       "name": "爱看 1.11.2",
-      "downloads": 4
+      "downloads": 5
     },
     {
       "tag": "v1.11.1",
       "name": "爱看 1.11.1",
-      "downloads": 2
+      "downloads": 3
     },
     {
       "tag": "v1.11.0",
       "name": "爱看 1.11.0",
-      "downloads": 44
+      "downloads": 45
     },
     {
       "tag": "v1.10.12",
       "name": "爱看 1.10.12",
-      "downloads": 471
+      "downloads": 472
     },
     {
       "tag": "v1.10.11",
       "name": "爱看 1.10.11",
-      "downloads": 556
+      "downloads": 557
     },
     {
       "tag": "v1.10.10",
       "name": "爱看 1.10.10",
-      "downloads": 838
+      "downloads": 839
     },
     {
       "tag": "v1.10.9",
       "name": "爱看 1.10.9",
-      "downloads": 1163
+      "downloads": 1164
     },
     {
       "tag": "v1.10.8",
       "name": "爱看 1.10.8",
-      "downloads": 6
+      "downloads": 7
     },
     {
       "tag": "v1.10.7",
       "name": "爱看 1.10.7",
-      "downloads": 413
+      "downloads": 414
     },
     {
       "tag": "v1.10.6",
       "name": "爱看 1.10.6",
-      "downloads": 239
+      "downloads": 240
     }
   ],
   "archivedDownloadsByRelease": {
@@ -84,85 +89,91 @@
       "id": "499181952",
       "tag": "v1.10.10",
       "name": "ikandroid-1.10.10.apk",
-      "downloadCount": 838
+      "downloadCount": 839
     },
     {
       "id": "505544710",
       "tag": "v1.10.11",
       "name": "ikandroid-1.10.11.apk",
-      "downloadCount": 556
+      "downloadCount": 557
     },
     {
       "id": "509270935",
       "tag": "v1.10.12",
       "name": "ikandroid-1.10.12.apk",
-      "downloadCount": 471
+      "downloadCount": 472
     },
     {
       "id": "492133472",
       "tag": "v1.10.6",
       "name": "ikandroid-1.10.6.apk",
-      "downloadCount": 211
+      "downloadCount": 212
     },
     {
       "id": "493367212",
       "tag": "v1.10.7",
       "name": "ikandroid-1.10.7.apk",
-      "downloadCount": 413
+      "downloadCount": 414
     },
     {
       "id": "495738057",
       "tag": "v1.10.8",
       "name": "ikandroid-1.10.8.apk",
-      "downloadCount": 6
+      "downloadCount": 7
     },
     {
       "id": "495747437",
       "tag": "v1.10.9",
       "name": "ikandroid-1.10.9.apk",
-      "downloadCount": 1163
+      "downloadCount": 1164
     },
     {
       "id": "511876310",
       "tag": "v1.11.0",
       "name": "ikandroid-1.11.0.apk",
-      "downloadCount": 44
+      "downloadCount": 45
     },
     {
       "id": "512079293",
       "tag": "v1.11.1",
       "name": "ikandroid-1.11.1.apk",
-      "downloadCount": 2
+      "downloadCount": 3
     },
     {
       "id": "512095022",
       "tag": "v1.11.2",
       "name": "ikandroid-1.11.2.apk",
-      "downloadCount": 4
+      "downloadCount": 5
     },
     {
       "id": "512156075",
       "tag": "v1.11.3",
       "name": "ikandroid-1.11.3.apk",
-      "downloadCount": 489
+      "downloadCount": 490
     },
     {
       "id": "513589775",
       "tag": "v1.11.4",
       "name": "ikandroid-1.11.4.apk",
-      "downloadCount": 140
+      "downloadCount": 141
     },
     {
       "id": "513953321",
       "tag": "v1.11.5",
       "name": "ikandroid-1.11.5.apk",
-      "downloadCount": 3644
+      "downloadCount": 3645
     },
     {
       "id": "540248711",
       "tag": "v1.11.6",
       "name": "ikandroid-1.11.6.apk",
-      "downloadCount": 5713
+      "downloadCount": 5720
+    },
+    {
+      "id": "852819948",
+      "tag": "v1.11.7",
+      "name": "ikandroid-1.11.7.apk",
+      "downloadCount": 259
     }
   ]
 }
