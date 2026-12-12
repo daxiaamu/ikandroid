@@ -1,11 +1,11 @@
 {
-  "tag": "v1.11.7",
-  "versionCode": 55,
-  "versionName": "1.11.7",
-  "name": "爱看 1.11.7",
-  "notes": "解决部分网络环境下无法正常使用的问题。",
-  "publishedAt": "2026-12-08T23:41:37Z",
-  "releaseUrl": "https://github.com/daxiaamu/ikandroid/releases/tag/v1.11.7",
-  "apkUrl": "https://github.com/daxiaamu/ikandroid/releases/download/v1.11.7/ikandroid-1.11.7.apk",
+  "tag": "v1.11.8",
+  "versionCode": 56,
+  "versionName": "1.11.8",
+  "name": "爱看 1.11.8",
+  "notes": "- 优化播放器布局\n- 新增支持显示弹幕\n",
+  "publishedAt": "2026-12-12T16:51:53Z",
+  "releaseUrl": "https://github.com/daxiaamu/ikandroid/releases/tag/v1.11.8",
+  "apkUrl": "https://github.com/daxiaamu/ikandroid/releases/download/v1.11.8/ikandroid-1.11.8.apk",
   "maxForcedVersionCode": 0
 }
