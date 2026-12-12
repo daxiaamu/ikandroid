@@ -1,10 +1,10 @@
 {
-  "totalDownloads": 14566,
+  "totalDownloads": 14675,
   "releases": [
     {
       "tag": "v1.11.7",
       "name": "爱看 1.11.7",
-      "downloads": 810
+      "downloads": 919
     },
     {
       "tag": "v1.11.6",
@@ -173,7 +173,7 @@
       "id": "852819948",
       "tag": "v1.11.7",
       "name": "ikandroid-1.11.7.apk",
-      "downloadCount": 810
+      "downloadCount": 919
     }
   ]
 }
