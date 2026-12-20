@@ -1,10 +1,10 @@
 {
-  "totalDownloads": 16013,
+  "totalDownloads": 16066,
   "releases": [
     {
       "tag": "v1.11.9",
       "name": "爱看 1.11.9",
-      "downloads": 1158
+      "downloads": 1210
     },
     {
       "tag": "v1.11.8",
@@ -14,7 +14,7 @@
     {
       "tag": "v1.11.7",
       "name": "爱看 1.11.7",
-      "downloads": 1032
+      "downloads": 1033
     },
     {
       "tag": "v1.11.6",
@@ -183,7 +183,7 @@
       "id": "852819948",
       "tag": "v1.11.7",
       "name": "ikandroid-1.11.7.apk",
-      "downloadCount": 1032
+      "downloadCount": 1033
     },
     {
       "id": "870934961",
@@ -195,7 +195,7 @@
       "id": "872270092",
       "tag": "v1.11.9",
       "name": "ikandroid-1.11.9.apk",
-      "downloadCount": 1158
+      "downloadCount": 1210
     }
   ]
 }
